@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       compromise:
-        specifier: 14.21.0
-        version: 14.21.0
+        specifier: 14.22.0
+        version: 14.22.0
     devDependencies:
       '@types/node':
         specifier: 26.6.12
@@ -814,16 +814,16 @@ packages:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
 
-  compromise@14.21.0:
-    resolution: {integrity: sha512-b33R1jm4wbJ2I/PmhrMmQkmYs9T5pcQ/KwbwPHt63Q4FN4n7F+otgarsHV9NSV0ijuaw0RHHg/MyK+E4sFpSzg==}
+  compromise@14.22.0:
+    resolution: {integrity: sha512-L9G26DAMPczOIpjObWAjRzJCd3BHC1Hmqo7gvrIgZ7HvcO5kbdP+zi0gbzJdDA29D8SKaPlHyr/ufHAAs9q+Qw==}
     engines: {node: '>=18'}
     hasBin: true
 
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
 
-  efrt@2.9.0:
-    resolution: {integrity: sha512-ZMAvlcu4AfmtJ4K/0hs0uofVUZPSeLG/w4yOyZawQLl9YEy8iDKIxIIPsUAlS907clC7bgD17e73vi5unwNE/g==}
+  efrt@2.9.1:
+    resolution: {integrity: sha512-ncDcRJbkW+v9v1aDunbnZbMzSNpZQrjTK56d9Kp+OJKKMT/b0vKcQqVweiXPOKkc2V9yzk04fZbRzhWoJJwa/g==}
     engines: {node: '>=12.0.0'}
 
   es-module-lexer@2.3.2:
@@ -1375,14 +1375,14 @@ snapshots:
 
   chai@6.3.0: {}
 
-  compromise@14.21.0:
+  compromise@14.22.0:
     dependencies:
-      efrt: 2.9.0
+      efrt: 2.9.1
       suffix-thumb: 6.1.0
 
   convert-source-map@2.0.0: {}
 
-  efrt@2.9.0: {}
+  efrt@2.9.1: {}
 
   es-module-lexer@2.3.2: {}
 
