@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       compromise:
-        specifier: 14.22.0
-        version: 14.22.0
+        specifier: 14.22.1
+        version: 14.22.1
     devDependencies:
       '@types/node':
         specifier: 26.6.12
@@ -814,8 +814,8 @@ packages:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
 
-  compromise@14.22.0:
-    resolution: {integrity: sha512-L9G26DAMPczOIpjObWAjRzJCd3BHC1Hmqo7gvrIgZ7HvcO5kbdP+zi0gbzJdDA29D8SKaPlHyr/ufHAAs9q+Qw==}
+  compromise@14.22.1:
+    resolution: {integrity: sha512-zZZL/pra9F7SULNj0ptCJi9b2BsWCUoy8EjfpnkG6G43XHOehEQBoSc0n8yWIDWzkyV7D22e4QKAz+BOeRz6pg==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -1375,7 +1375,7 @@ snapshots:
 
   chai@6.3.0: {}
 
-  compromise@14.22.0:
+  compromise@14.22.1:
     dependencies:
       efrt: 2.9.1
       suffix-thumb: 6.1.0
